@@ -1,0 +1,19 @@
+{
+  "name": "jabi",
+  "description": "Jabi for Claude Code: draw and talk on the screens of your agent.",
+  "owner": {
+    "name": "Iterbase",
+    "email": "support@jabi.app",
+    "url": "https://iterbase.eu"
+  },
+  "plugins": [
+    {
+      "name": "jabi",
+      "source": "./",
+      "description": "Draw and talk on Claude's screenshots and designs, on a phone, on a tablet or in the browser. Claude gets the marks back.",
+      "homepage": "https://jabi.app",
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}
